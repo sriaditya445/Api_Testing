@@ -1,0 +1,16 @@
+-------------------------------------------------------------------------------
+Test set: com.api.runner.TestRunner
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 1.697 s <<< FAILURE! - in com.api.runner.TestRunner
+runScenario(com.api.runner.TestRunner)  Time elapsed: 0.036 s  <<< FAILURE!
+java.lang.AssertionError: 
+1 expectation failed.
+Expected status code <200> but was <404>.
+
+
+runScenario(com.api.runner.TestRunner)  Time elapsed: 0.021 s  <<< FAILURE!
+java.lang.AssertionError: 
+1 expectation failed.
+Expected status code <200> but was <404>.
+
+
